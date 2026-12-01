@@ -4,7 +4,7 @@ import "./App.css";
 import JobForm from "./components/JobForm";
 import JobList from "./components/JobList";
 
-const API_URL = "http://localhost:5000/api/jobs";
+const API_URL = "https://career-bridge-project.vercel.app/api/jobs";
 
 const initialForm = {
   title: "",
